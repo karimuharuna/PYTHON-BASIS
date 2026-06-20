@@ -1,1 +1,3 @@
-# PYTHON-BASIS
+# PYTHON BASICS
+
+This Repository contains notebooks for beginners
